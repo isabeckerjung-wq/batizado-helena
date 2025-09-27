@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Batizado da Helena</title>
+
+  <!-- Fonte para o título -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Overlay da porta -->
+  <!-- Overlay da porta -->
+<div class="porta-container" id="porta">
+  <div class="porta esquerda" aria-hidden="true">
+    <img src="https://files.idyllic.app/files/static/233675?width=1280&optimizer=image" alt="Porta">
+  </div>
+  <div class="porta direita" aria-hidden="true">
+    <img src="https://files.idyllic.app/files/static/233675?width=1280&optimizer=image" alt="Porta">
+  </div>
+</div>
+
+
+  <!-- Conteúdo principal -->
+  <main class="conteudo-site" id="conteudo">
+    <h1 class="titulo">Batizado da Helena 🌹</h1>
+
+    <div class="foto-container">
+      <img src="images/foto-helena.jpg" alt="Helena" class="photo">
+    </div>
+
+    <p class="subtexto">Você é nosso convidado especial!</p>
+    <p class="details">🗓 04/10/2025 • ⛪ Paróquia São Luís Gonzaga • 🕥 10:30</p>
+
+    <!-- Formulário RSVP -->
+    <section class="rsvp">
+      <h2>Confirme sua presença</h2>
+      <form id="rsvpForm">
+        <input type="text" name="nome" placeholder="Seu nome completo" required>
+        <select name="presenca" required>
+          <option value="">Vai comparecer?</option>
+          <option value="Batizado_Almoco">No Batizado & Almoço</option>
+          <option value="So_Batizado">Só no Batizado</option>
+          <option value="Nenhum">Em nenhum</option>
+        </select>
+        <button type="submit">Confirmar presença</button>
+      </form>
+      <p id="respostaMensagem"></p>
+    </section>
+
+    <!-- Localização da Igreja -->
+    <section class="localizacao">
+      <h2>📍 Local da cerimônia</h2>
+      <p>Paróquia São Luís Gonzaga<br>R. Cônego José Leão Hartman, 82 - Centro, Canoas - RS, 92310-400</p>
+      <div class="mapa">
+        <iframe
+         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3458.121952878411!2d-51.183935899999994!3d-29.9183911!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9519652e18adb40d%3A0x9e9cc459c3135727!2zUGFyw7NxdWlhIFPDo28gTHXDrXMgR29uemFnYQ!5e0!3m2!1spt-BR!2sbr!4v1758940594132!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <!-- Local do Almoço -->
+    <section class="localizacao" id="local-almoco">
+      <h2>🍽️ Local do Almoço</h2>
+      <p>Pizzaria Casseroles<br>
+ R. Siqueira Campos, 382 - Centro, Canoas - RS, 92010-230</p>
+      <div class="mapa">
+        <iframe
+          
+   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3458.3096628766734!2d-51.1816531!3d-29.912986099999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95197aa99d2e4243%3A0x724e1cb73861409f!2sCasseroles%20pizzaria%20e%20galeteria!5e0!3m2!1spt-BR!2sbr!4v1758940327022!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>" 
+  
+
+
+
+        </iframe>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section class="galeria">
+      <h2>📸 Galeria</h2>
+      <div class="fotos-galeria">
+        <img src="images/foto-helena.jpg" alt="Helena 1">
+        <img src="images/foto-helena2.jpg" alt="Helena 2">
+        <img src="images/foto-helena3.jpg" alt="Helena 3">
+      </div>
+    </section>
+
+    <footer>💖 Feito com amor para a Helena</footer>
+  </main>
+
+  <!-- Áudio da porta -->
+  <audio id="openAudio" src="audio/porta.mp3" preload="auto"></audio>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+  <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+  <a class="whatsapp-button" href="https://wa.me/5551991268070" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+      <path fill="white" d="M20.52 3.48A11.88 11.88 0 0012 .5 11.9 11.9 0 003.48 3.48 11.9 11.9 0 00.5 12c0 2.1.55 4.15 1.6 5.95L.5 23.5l5.77-1.53A11.88 11.88 0 0012 23.5c3.18 0 6.14-1.24 8.52-3.48A11.88 11.88 0 0023.5 12c0-3.18-1.24-6.14-3-8.52zM12 21.5a9.5 9.5 0 01-4.8-1.3l-.34-.2-3.4.9.9-3.33-.2-.35A9.5 9.5 0 012.5 12 9.5 9.5 0 0112 2.5 9.5 9.5 0 0121.5 12 9.5 9.5 0 0112 21.5z"/>
+      <path fill="white" d="M17.4 14.1c-.25-.12-1.48-.73-1.71-.82-.23-.1-.4-.12-.57.12-.17.25-.66.82-.8.99-.15.16-.3.18-.55.06-.25-.12-1.05-.39-2-1.22-.74-.66-1.24-1.48-1.38-1.73-.14-.25-.01-.38.11-.5.11-.11.25-.3.37-.45.12-.15.16-.25.25-.42.09-.17.05-.31-.02-.43-.07-.12-.57-1.37-.78-1.88-.2-.49-.4-.43-.57-.44-.15 0-.32-.01-.49-.01-.17 0-.45.06-.69.31-.24.25-.91.89-.91 2.17 0 1.27.93 2.5 1.06 2.68.12.18 1.82 2.86 4.41 3.9 1.09.44 1.94.7 2.61.9.96.27 1.83.23 2.52.14.77-.1 1.48-.6 1.69-1.18.2-.58.2-1.08.14-1.18-.06-.1-.23-.16-.48-.28z"/>
+    </svg>
+  </a>
+</body>
+</html>
